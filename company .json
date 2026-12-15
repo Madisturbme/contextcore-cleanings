@@ -1,0 +1,156 @@
+{
+  "name": "Example Cleaning Co",
+  "notice": "Demo project with a made-up company. Please do not type personal details.",
+  "categories": {
+    "Same-day": {
+      "keywords": [
+        "same day",
+        "same-day",
+        "today",
+        "tonight",
+        "this morning",
+        "this afternoon",
+        "this evening",
+        "urgent",
+        "emergency",
+        "right away",
+        "as soon as possible"
+      ],
+      "also": [
+        "Services"
+      ]
+    },
+    "Guarantee": {
+      "keywords": [
+        "guarantee",
+        "refund",
+        "not happy",
+        "re-clean",
+        "money back"
+      ],
+      "also": []
+    },
+    "Pricing": {
+      "keywords": [
+        "price",
+        "pricing",
+        "cost",
+        "how much",
+        "charge",
+        "quote",
+        "quotation",
+        "estimate",
+        "free",
+        "expensive"
+      ],
+      "also": [
+        "Services"
+      ]
+    },
+    "Services": {
+      "keywords": [
+        "clean",
+        "tenancy",
+        "moving out",
+        "carpet",
+        "window",
+        "oven"
+      ],
+      "also": []
+    },
+    "Company": {
+      "keywords": [
+        "where",
+        "located",
+        "location",
+        "address",
+        "based"
+      ],
+      "also": []
+    },
+    "Customers": {
+      "keywords": [
+        "customer",
+        "landlord",
+        "business",
+        "office",
+        "household"
+      ],
+      "also": []
+    }
+  },
+  "records": [
+    {
+      "id": "C001",
+      "category": "Company",
+      "content": "Example Cleaning Co is located in Leeds, United Kingdom.",
+      "status": "Verified",
+      "examples": [
+        "Where are you based?",
+        "What is your location?"
+      ]
+    },
+    {
+      "id": "C002",
+      "category": "Services",
+      "content": "Example Cleaning Co provides regular house cleaning, office cleaning and deep cleaning.",
+      "status": "Verified",
+      "examples": [
+        "Do you clean houses?",
+        "I need my office cleaned.",
+        "Do you do deep cleans?"
+      ]
+    },
+    {
+      "id": "C003",
+      "category": "Services",
+      "content": "Example Cleaning Co provides end of tenancy cleaning for people moving out of a rented property.",
+      "status": "Verified",
+      "examples": [
+        "I am moving out and need the flat cleaned.",
+        "Do you do end of tenancy cleaning?"
+      ]
+    },
+    {
+      "id": "C004",
+      "category": "Customers",
+      "content": "Example Cleaning Co serves households, landlords and businesses.",
+      "status": "Verified",
+      "examples": [
+        "Do you work with businesses?",
+        "Do you clean for landlords?"
+      ]
+    },
+    {
+      "id": "C005",
+      "category": "Same-day",
+      "content": "Example Cleaning Co has not confirmed whether it offers same-day or urgent cleaning. A company representative must confirm availability.",
+      "status": "Unconfirmed",
+      "examples": [
+        "Can someone come today?",
+        "Do you offer urgent cleaning?"
+      ]
+    },
+    {
+      "id": "C006",
+      "category": "Pricing",
+      "content": "Example Cleaning Co has not confirmed its prices or quotation rates. A company representative must confirm the price.",
+      "status": "Unconfirmed",
+      "examples": [
+        "How much do you charge?",
+        "What are your cleaning prices?",
+        "Can I get a quote?"
+      ]
+    },
+    {
+      "id": "C007",
+      "category": "Guarantee",
+      "content": "Example Cleaning Co has not confirmed any satisfaction guarantee, refund or free re-clean. A company representative must confirm the terms.",
+      "status": "Unconfirmed",
+      "examples": [
+        "Do you have a guarantee?",
+        "Can I get a refund if I am not happy?"
+      ]
+    }
+  ]
+}
